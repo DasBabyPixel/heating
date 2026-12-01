@@ -31,7 +31,7 @@ dependencies {
         exclude("ch.qos.logback", "logback-classic")
     }
     testImplementation(kotlin("test"))
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 
     developmentOnly(libs.spring.boot.devtools)
 }
