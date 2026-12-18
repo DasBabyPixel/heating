@@ -32,7 +32,7 @@
     "async": "3.2.6",
     "glob": "10.5.0",
     "rollup-plugin-brotli": "3.1.0",
-    "rollup-plugin-visualizer": "5.14.0",
+    "rollup-plugin-visualizer": "7.3.0",
     "strip-css-comments": "5.0.0",
     "transform-ast": "2.4.4",
     "typescript": "5.9.3",
